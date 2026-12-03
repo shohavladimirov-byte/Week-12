@@ -18,6 +18,9 @@ int findMiddleIndex(const vector<int>& nums) {
         if (leftSum == total - leftSum - nums[i+1]) {
             return i+1;
         }
+        else {
+            leftSum = 0;
+        }
     }
 
 }
