@@ -22,7 +22,7 @@ int findMiddleIndex(const vector<int>& nums) {
             leftSum = 0;
         }
     }
-
+return -1;
 }
 
 
